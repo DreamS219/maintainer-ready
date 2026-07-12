@@ -1,5 +1,9 @@
 # Maintainer Ready
 
+[![PyPI version](https://img.shields.io/pypi/v/maintainer-ready.svg)](https://pypi.org/project/maintainer-ready/)
+[![Python versions](https://img.shields.io/pypi/pyversions/maintainer-ready.svg)](https://pypi.org/project/maintainer-ready/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Maintainer Ready is a small command-line tool that audits whether an open-source
 repository has the public signals maintainers usually need before a project can
 grow: a useful README, a license, contribution guidance, security policy, issue
@@ -16,6 +20,8 @@ they can run before a release, before asking for contributors, or before sharing
 the project publicly.
 
 ## Install
+
+Maintainer Ready is available on [PyPI](https://pypi.org/project/maintainer-ready/).
 
 ```bash
 python -m pip install maintainer-ready
