@@ -47,7 +47,17 @@ Write machine-readable output:
 maintainer-ready . --json
 ```
 
-Fail when the score is below a threshold:
+Write a Markdown table for an issue or pull request:
+
+```bash
+maintainer-ready . --format markdown > readiness.md
+```
+
+The table includes the score, all checks and a next step for each warning.
+It omits the absolute repository path. Text is still the default, and
+`--format json` is equivalent to `--json`.
+
+Fail when the score is below a threshold (works with any output format):
 
 ```bash
 maintainer-ready . --min-score 80
